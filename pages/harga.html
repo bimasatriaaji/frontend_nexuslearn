@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="id" data-tema="terang">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harga | NexusLearn</title>
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="../assets/css/base.css">
+    <link rel="stylesheet" href="../assets/css/layout.css">
+    <link rel="stylesheet" href="../assets/css/components.css">
+    <link rel="stylesheet" href="../assets/css/navigation.css">
+    <link rel="stylesheet" href="../assets/css/utilities.css">
+    <link rel="stylesheet" href="../assets/css/responsive.css">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📚</text></svg>">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <a href="../index.html" class="logo">
+                <div class="logo-icon">NL</div>
+                <span class="logo-text">Nexus<span class="logo-highlight">Learn</span></span>
+            </a>
+            
+            <div class="nav-menu">
+                <a href="../index.html" class="nav-link">Beranda</a>
+                <a href="fitur.html" class="nav-link">Fitur</a>
+                <a href="solusi.html" class="nav-link">Solusi</a>
+                <a href="harga.html" class="nav-link aktif">Harga</a>
+                <a href="tentang.html" class="nav-link">Tentang</a>
+                <a href="kontak.html" class="nav-link">Kontak</a>
+            </div>
+            
+            <div class="nav-actions">
+                <a href="#" class="btn btn-text">Masuk</a>
+                <a href="harga.html" class="btn btn-primary">Mulai Gratis</a>
+                <button class="theme-toggle" id="themeToggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </div>
+            
+            <button class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Harga -->
+    <section class="page-hero">
+        <div class="container">
+            <div class="page-hero-content">
+                <h1 class="page-title">Harga yang Transparan</h1>
+                <p class="page-subtitle">Pilih paket yang sesuai dengan kebutuhan organisasi Anda</p>
+                
+                <!-- Toggle Billing -->
+                <div class="billing-toggle">
+                    <span>Bulanan</span>
+                    <div class="toggle-switch">
+                        <input type="checkbox" id="billingToggle" class="toggle-input">
+                        <label for="billingToggle" class="toggle-label"></label>
+                    </div>
+                    <span>Tahunan <span class="discount-badge">Hemat 20%</span></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Paket Harga -->
+    <section class="section">
+        <div class="container">
+            <div class="pricing-grid">
+                <!-- Paket Dasar -->
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>Dasar</h3>
+                        <p>Cocok untuk sekolah kecil atau tim dengan kebutuhan sederhana</p>
+                        <div class="price">
+                            <span class="currency">Rp</span>
+                            <span class="amount" data-bulanan="299000" data-tahunan="239200">299</span>
+                            <span class="thousand">.000</span>
+                            <span class="period">/bulan</span>
+                        </div>
+                        <p class="price-note">Untuk hingga 100 pengguna</p>
+                    </div>
+                    
+                    <div class="pricing-features">
+                        <div class="feature-item">
+                            <i class="fas fa-check"></i>
+                            <span>Hingga 100 pengguna aktif</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check"></i>
+                            <span>Manajemen kursus dasar</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check"></i>
+                            <span>Quiz dan penilaian otomatis</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check"></i>
+                            <span>Forum diskusi terbatas</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check"></i>
+                            <span>Laporan dasar</span>
+                        </div>
+                        <div class="feature-item disabled">
+                            <i class="fas fa-times"></i>
+                            <span>Integrasi API</span>
+                        </div>
+                        <div class="feature-item disabled">
+                            <i class="fas fa-times"></i>
+                            <span>Analitik lanjutan</span>
+                        </div>
+                        <div class="feature-item disabled">
+                            <i class="fas fa-times"></i>
+                            <span>Branding kustom</span>
+                        </div>
+                    </div>
+                    
+                    <a href="kontak.html" class="btn btn-outline btn-block">Pilih Paket</a>
+                </div>
+                
+                <!-- Paket Profesional -->
+                <div class="pricing-card featured">
+                    <div class="pricing-badge">Paling Populer</div>
+                    <div class="pricing-header">
+                        <h3>Profesional</h3>
+                        <p>Untuk institusi pendidikan menengah dan perusahaan kecil-menengah</p>
+                        <div class="price">
+                            <span class="currency">Rp</span>
+                            <span class="amount" data-bulanan="899000" data-tahunan="719200">899</span>
+                            <span class="thousand">.000</span>
+                            <span class="period">/bulan</span>
+                        </div>
+                        <p class="price-note">Untuk hingga 1.000 pengguna</p>
+                    </div>
+                    
+                    <div class="pricing-features">
+                        <div class="feature-item">
+                            <i class="fas fa-check"></i>
+                            <span>Hingga 1.000 pengguna aktif</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check"></i>
+                            <span>Semua fitur paket Dasar</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check"></i>
+                            <span>Analitik dan pelaporan lanjutan</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check"></i>
+                            <span>Integrasi API terbatas</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check"></i>
+                            <span>Branding kustom dasar</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check"></i>
+                            <span>Sertifikasi dan badge digital</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check"></i>
+                            <span>SSO (Single Sign-On)</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check"></i>
+                            <span>Priority support via email</span>
+                        </div>
+                    </div>
+                    
+                    <a href="kontak.html" class="btn btn-primary btn-block">Pilih Paket</a>
+                </div>
+                
+                <!-- Paket Enterprise -->
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>Enterprise</h3>
+                        <p>Untuk universitas besar, perusahaan multinasional, dan pemerintah</p>
+                        <div class="price">
+                            <span class="currency">Rp</span>
+                            <span class="amount" data-bulanan="2499000" data-tahunan="1999200">2.499</span>
+                            <span class="thousand">.000</span>
+                            <span class="period">/bulan</span>
+                        </div>
+                        <p class="price-note">Pengguna tidak terbatas</p>
+                    </div>
+                    
+                    <div class="pricing-features">
+                        <div class="feature-item">
+                            <i class="fas fa-check"></i>
+                            <span>Pengguna tidak terbatas</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check"></i>
+                            <span>Semua fitur paket Profesional</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check"></i>
+                            <span>White-label solution</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check"></i>
+                            <span>Integrasi API lengkap</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check"></i>
+                            <span>Custom development</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check"></i>
+                            <span>Dedicated account manager</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check"></i>
+                            <span>24/7 priority support</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check"></i>
+                            <span>On-premise deployment option</span>
+                        </div>
+                    </div>
+                    
+                    <a href="kontak.html" class="btn btn-outline btn-block">Hubungi Penjualan</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fitur Perbandingan -->
+    <section class="section bg-light">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Perbandingan Fitur</h2>
+                <p class="section-subtitle">Lihat perbedaan fitur di setiap paket</p>
+            </div>
+            
+            <div class="comparison-table">
+                <div class="table-wrapper">
+                    <table class="feature-comparison">
+                        <thead>
+                            <tr>
+                                <th>Fitur</th>
+                                <th>Dasar</th>
+                                <th>Profesional</th>
+                                <th>Enterprise</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Jumlah Pengguna</td>
+                                <td>Hingga 100</td>
+                                <td>Hingga 1.000</td>
+                                <td>Tidak terbatas</td>
+                            </tr>
+                            <tr>
+                                <td>Penyimpanan</td>
+                                <td>50 GB</td>
+                                <td>500 GB</td>
+                                <td>1 TB+</td>
+                            </tr>
+                            <tr>
+                                <td>Analitik Dasar</td>
+                                <td><i class="fas fa-check"></i></td>
+                                <td><i class="fas fa-check"></i></td>
+                                <td><i class="fas fa-check"></i></td>
+                            </tr>
+                            <tr>
+                                <td>Analitik Lanjutan</td>
+                                <td><i class="fas fa-times"></i></td>
+                                <td><i class="fas fa-check"></i></td>
+                                <td><i class="fas fa-check"></i></td>
+                            </tr>
+                            <tr>
+                                <td>API Access</td>
+                                <td><i class="fas fa-times"></i></td>
+                                <td>Terbatas</td>
+                                <td>Lengkap</td>
+                            </tr>
+                            <tr>
+                                <td>Branding Kustom</td>
+                                <td><i class="fas fa-times"></i></td>
+                                <td>Dasar</td>
+                                <td>Penuh</td>
+                            </tr>
+                            <tr>
+                                <td>SSO Integration</td>
+                                <td><i class="fas fa-times"></i></td>
+                                <td><i class="fas fa-check"></i></td>
+                                <td><i class="fas fa-check"></i></td>
+                            </tr>
+                            <tr>
+                                <td>Priority Support</td>
+                                <td>Email</td>
+                                <td>Email & Chat</td>
+                                <td>24/7 Phone</td>
+                            </tr>
+                            <tr>
+                                <td>SLA (Uptime)</td>
+                                <td>99%</td>
+                                <td>99.5%</td>
+                                <td>99.9%</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Pertanyaan Umum</h2>
+                <p class="section-subtitle">Temukan jawaban untuk pertanyaan yang sering diajukan</p>
+            </div>
+            
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Apakah ada uji coba gratis?</h3>
+                        <button class="faq-toggle">
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Ya! Kami menawarkan uji coba gratis 14 hari untuk semua paket. Anda akan mendapatkan akses penuh ke semua fitur selama periode uji coba tanpa perlu kartu kredit.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Bisakah saya mengupgrade atau downgrade paket?</h3>
+                        <button class="faq-toggle">
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Tentu! Anda bisa mengupgrade atau downgrade paket kapan saja. Perubahan akan berlaku pada siklus penagihan berikutnya. Downgrade tidak akan menyebabkan hilangnya data.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Apakah ada biaya setup atau hidden fees?</h3>
+                        <button class="faq-toggle">
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Tidak ada biaya setup atau hidden fees. Harga yang tertera adalah harga final yang akan Anda bayar setiap bulan/tahun. Semua pembaruan fitur termasuk dalam harga berlangganan.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Bagaimana cara pembayaran?</h3>
+                        <button class="faq-toggle">
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Kami menerima pembayaran melalui transfer bank, kartu kredit (Visa, Mastercard), dan virtual account. Untuk paket Enterprise, kami juga menawarkan opsi invoice dan pembayaran triwulanan/tahunan.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Apakah data saya aman?</h3>
+                        <button class="faq-toggle">
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Sangat aman. Data Anda dienkripsi end-to-end dan disimpan di server lokal Indonesia yang sesuai dengan regulasi PDP. Kami juga compliant dengan standar keamanan internasional.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Apakah ada diskon untuk institusi pendidikan?</h3>
+                        <button class="faq-toggle">
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Ya! Kami menawarkan diskon khusus 30% untuk sekolah, universitas, dan institusi pendidikan yang terdaftar. Hubungi tim penjualan kami untuk informasi lebih lanjut.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2 class="cta-title">Siap Memulai?</h2>
+                <p class="cta-subtitle">Mulai uji coba gratis 14 hari tanpa perlu kartu kredit</p>
+                <div class="cta-actions">
+                    <a href="../index.html" class="btn btn-primary btn-large">
+                        Mulai Uji Coba Gratis
+                        <i class="fas fa-rocket"></i>
+                    </a>
+                    <a href="kontak.html" class="btn btn-outline btn-large">
+                        Hubungi Penjualan
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="index.html" class="logo">
+                        <div class="logo-icon">NL</div>
+                        <span class="logo-text">Nexus<span class="logo-highlight">Learn</span></span>
+                    </a>
+                    <p class="footer-description">
+                        Platform pembelajaran modern untuk institusi pendidikan dan perusahaan di Indonesia.
+                    </p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Produk</h4>
+                    <a href="pages/fitur.html">Fitur</a>
+                    <a href="pages/solusi.html">Solusi</a>
+                    <a href="pages/harga.html">Harga</a>
+                    <a href="pages/fitur.html#api">API</a>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Perusahaan</h4>
+                    <a href="pages/tentang.html">Tentang Kami</a>
+                    <a href="pages/tentang.html#karir">Karir</a>
+                    <a href="#">Blog</a>
+                    <a href="pages/kontak.html">Kontak</a>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Resources</h4>
+                    <a href="#">Dokumentasi</a>
+                    <a href="#">Pusat Bantuan</a>
+                    <a href="#">Komunitas</a>
+                    <a href="#">Status</a>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Legal</h4>
+                    <a href="#">Kebijakan Privasi</a>
+                    <a href="#">Syarat Layanan</a>
+                    <a href="#">Cookie Policy</a>
+                    <a href="#">GDPR</a>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; <span id="tahunSekarang"></span> NexusLearn. Semua hak dilindungi.</p>
+                <div class="footer-links">
+                    <a href="#">Privasi</a>
+                    <a href="#">Syarat</a>
+                    <a href="#">Sitemap</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="../assets/js/core.js" type="module"></script>
+    <script src="../assets/js/navigation.js" type="module"></script>
+    <script src="../assets/js/ui.js" type="module"></script>
+    <script src="../assets/js/theme.js" type="module"></script>
+</body>
+</html>

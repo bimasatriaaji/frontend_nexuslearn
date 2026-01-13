@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="id" data-tema="terang">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontak | NexusLearn</title>
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="../assets/css/base.css">
+    <link rel="stylesheet" href="../assets/css/layout.css">
+    <link rel="stylesheet" href="../assets/css/components.css">
+    <link rel="stylesheet" href="../assets/css/navigation.css">
+    <link rel="stylesheet" href="../assets/css/utilities.css">
+    <link rel="stylesheet" href="../assets/css/responsive.css">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📚</text></svg>">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <a href="../index.html" class="logo">
+                <div class="logo-icon">NL</div>
+                <span class="logo-text">Nexus<span class="logo-highlight">Learn</span></span>
+            </a>
+            
+            <div class="nav-menu">
+                <a href="../index.html" class="nav-link">Beranda</a>
+                <a href="fitur.html" class="nav-link">Fitur</a>
+                <a href="solusi.html" class="nav-link">Solusi</a>
+                <a href="harga.html" class="nav-link">Harga</a>
+                <a href="tentang.html" class="nav-link">Tentang</a>
+                <a href="kontak.html" class="nav-link aktif">Kontak</a>
+            </div>
+            
+            <div class="nav-actions">
+                <a href="#" class="btn btn-text">Masuk</a>
+                <a href="harga.html" class="btn btn-primary">Mulai Gratis</a>
+                <button class="theme-toggle" id="themeToggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </div>
+            
+            <button class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Kontak -->
+    <section class="page-hero">
+        <div class="container">
+            <div class="page-hero-content">
+                <h1 class="page-title">Hubungi Kami</h1>
+                <p class="page-subtitle">Kami siap membantu Anda dalam perjalanan transformasi digital pendidikan</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kontak Grid -->
+    <section class="section">
+        <div class="container">
+            <div class="grid grid-2">
+                <!-- Form Kontak -->
+                <div class="contact-form-container">
+                    <h2 class="section-title">Kirim Pesan</h2>
+                    <p class="section-subtitle">Isi form di bawah ini dan tim kami akan menghubungi Anda dalam 24 jam</p>
+                    
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-group">
+                            <label for="name">Nama Lengkap *</label>
+                            <input type="text" id="name" name="name" required placeholder="Masukkan nama lengkap Anda">
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="email">Email *</label>
+                                <input type="email" id="email" name="email" required placeholder="nama@perusahaan.com">
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Nomor Telepon</label>
+                                <input type="tel" id="phone" name="phone" placeholder="0812-3456-7890">
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="company">Perusahaan/Institusi</label>
+                            <input type="text" id="company" name="company" placeholder="Nama perusahaan atau institusi">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="inquiry">Jenis Pertanyaan *</label>
+                            <select id="inquiry" name="inquiry" required>
+                                <option value="" disabled selected>Pilih jenis pertanyaan</option>
+                                <option value="demo">Request Demo</option>
+                                <option value="pricing">Pertanyaan Harga</option>
+                                <option value="technical">Dukungan Teknis</option>
+                                <option value="partnership">Kemitraan</option>
+                                <option value="other">Lainnya</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Pesan *</label>
+                            <textarea id="message" name="message" rows="5" required placeholder="Jelaskan kebutuhan Anda secara detail..."></textarea>
+                        </div>
+                        
+                        <div class="form-group">
+                            <div class="checkbox-group">
+                                <input type="checkbox" id="newsletter" name="newsletter">
+                                <label for="newsletter">Saya ingin menerima newsletter dan informasi terbaru dari NexusLearn</label>
+                            </div>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-large">
+                            Kirim Pesan
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+                
+                <!-- Informasi Kontak -->
+                <div class="contact-info-container">
+                    <h2 class="section-title">Informasi Kontak</h2>
+                    <p class="section-subtitle">Beberapa cara lain untuk menghubungi kami</p>
+                    
+                    <div class="contact-methods">
+                        <div class="contact-method">
+                            <div class="method-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="method-content">
+                                <h3>Kantor Pusat</h3>
+                                <p>Gedung Perkantoran Sudirman<br>
+                                Jl. Sudirman No. 123, Jakarta Selatan<br>
+                                DKI Jakarta 12190</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-method">
+                            <div class="method-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="method-content">
+                                <h3>Telepon</h3>
+                                <p>021-1234-5678 (Office)<br>
+                                0812-3456-7890 (Sales)</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-method">
+                            <div class="method-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="method-content">
+                                <h3>Email</h3>
+                                <p>info@nexuslearn.id (Umum)<br>
+                                sales@nexuslearn.id (Penjualan)<br>
+                                support@nexuslearn.id (Dukungan)</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-method">
+                            <div class="method-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="method-content">
+                                <h3>Jam Operasional</h3>
+                                <p>Senin - Jumat: 08:00 - 17:00 WIB<br>
+                                Sabtu: 09:00 - 14:00 WIB<br>
+                                Minggu: Tutup</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Peta -->
+                    <div class="contact-map">
+                        <div class="map-placeholder">
+                            <div class="map-content">
+                                <i class="fas fa-map-marked-alt"></i>
+                                <h4>Lokasi Kantor</h4>
+                                <p>Jakarta Selatan, DKI Jakarta</p>
+                                <button class="btn btn-outline btn-small">
+                                    Buka di Google Maps
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tim Penjualan -->
+    <section class="section bg-light">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Tim Penjualan Kami</h2>
+                <p class="section-subtitle">Hubungi langsung tim penjualan untuk konsultasi khusus</p>
+            </div>
+            
+            <div class="sales-team-grid">
+                <div class="sales-person">
+                    <div class="sales-avatar">
+                        <div class="avatar-initials">AS</div>
+                    </div>
+                    <div class="sales-info">
+                        <h3>Ahmad Setiawan</h3>
+                        <p class="sales-role">Account Executive - Pendidikan</p>
+                        <p class="sales-email">ahmad@nexuslearn.id</p>
+                        <a href="https://wa.me/6281234567890" class="btn btn-outline btn-small">
+                            <i class="fab fa-whatsapp"></i> WhatsApp
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="sales-person">
+                    <div class="sales-avatar">
+                        <div class="avatar-initials">RW</div>
+                    </div>
+                    <div class="sales-info">
+                        <h3>Ratna Wijaya</h3>
+                        <p class="sales-role">Account Executive - Korporat</p>
+                        <p class="sales-email">ratna@nexuslearn.id</p>
+                        <a href="https://wa.me/6281234567891" class="btn btn-outline btn-small">
+                            <i class="fab fa-whatsapp"></i> WhatsApp
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="sales-person">
+                    <div class="sales-avatar">
+                        <div class="avatar-initials">DS</div>
+                    </div>
+                    <div class="sales-info">
+                        <h3>Dewi Sari</h3>
+                        <p class="sales-role">Customer Success Manager</p>
+                        <p class="sales-email">dewi@nexuslearn.id</p>
+                        <a href="https://wa.me/6281234567892" class="btn btn-outline btn-small">
+                            <i class="fab fa-whatsapp"></i> WhatsApp
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Cepat -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Pertanyaan yang Sering Diajukan</h2>
+                <p class="section-subtitle">Temukan jawaban cepat untuk pertanyaan umum</p>
+            </div>
+            
+            <div class="quick-faq">
+                <div class="faq-item">
+                    <h3>Berapa lama waktu respons untuk pertanyaan melalui form kontak?</h3>
+                    <p>Tim kami akan merespons dalam waktu 24 jam kerja. Untuk urgensi tinggi, silakan hubungi nomor telepon yang tersedia.</p>
+                </div>
+                
+                <div class="faq-item">
+                    <h3>Apakah tersedia konsultasi gratis?</h3>
+                    <p>Ya, kami menawarkan konsultasi gratis 30 menit untuk memahami kebutuhan spesifik organisasi Anda.</p>
+                </div>
+                
+                <div class="faq-item">
+                    <h3>Bagaimana cara menjadwalkan demo?</h3>
+                    <p>Isi form kontak dengan pilihan "Request Demo" atau hubungi langsung tim penjualan kami untuk menjadwalkan demo sesuai waktu yang Anda inginkan.</p>
+                </div>
+                
+                <div class="faq-item">
+                    <h3>Apakah ada nomor darurat untuk masalah teknis?</h3>
+                    <p>Untuk masalah teknis darurat selama jam operasional, hubungi 021-1234-5678 ext. 2. Untuk setelah jam operasional, email support@nexuslearn.id dengan subject "URGENT".</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2 class="cta-title">Siap Memulai Percakapan?</h2>
+                <p class="cta-subtitle">Jadwalkan demo personal dengan tim kami untuk melihat platform secara langsung</p>
+                <div class="cta-actions">
+                    <a href="#contactForm" class="btn btn-primary btn-large">
+                        Request Demo
+                        <i class="fas fa-calendar-alt"></i>
+                    </a>
+                    <a href="harga.html" class="btn btn-outline btn-large">
+                        Lihat Harga
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="index.html" class="logo">
+                        <div class="logo-icon">NL</div>
+                        <span class="logo-text">Nexus<span class="logo-highlight">Learn</span></span>
+                    </a>
+                    <p class="footer-description">
+                        Platform pembelajaran modern untuk institusi pendidikan dan perusahaan di Indonesia.
+                    </p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Produk</h4>
+                    <a href="pages/fitur.html">Fitur</a>
+                    <a href="pages/solusi.html">Solusi</a>
+                    <a href="pages/harga.html">Harga</a>
+                    <a href="pages/fitur.html#api">API</a>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Perusahaan</h4>
+                    <a href="pages/tentang.html">Tentang Kami</a>
+                    <a href="pages/tentang.html#karir">Karir</a>
+                    <a href="#">Blog</a>
+                    <a href="pages/kontak.html">Kontak</a>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Resources</h4>
+                    <a href="#">Dokumentasi</a>
+                    <a href="#">Pusat Bantuan</a>
+                    <a href="#">Komunitas</a>
+                    <a href="#">Status</a>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Legal</h4>
+                    <a href="#">Kebijakan Privasi</a>
+                    <a href="#">Syarat Layanan</a>
+                    <a href="#">Cookie Policy</a>
+                    <a href="#">GDPR</a>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; <span id="tahunSekarang"></span> NexusLearn. Semua hak dilindungi.</p>
+                <div class="footer-links">
+                    <a href="#">Privasi</a>
+                    <a href="#">Syarat</a>
+                    <a href="#">Sitemap</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="../assets/js/core.js" type="module"></script>
+    <script src="../assets/js/navigation.js" type="module"></script>
+    <script src="../assets/js/forms.js" type="module"></script>
+    <script src="../assets/js/theme.js" type="module"></script>
+</body>
+</html>

@@ -1,0 +1,808 @@
+/* ========== RESPONSIVE DESIGN ========== */
+
+/* ========== BREAKPOINTS ========== */
+/*
+  Breakpoints:
+  - sm: 640px
+  - md: 768px
+  - lg: 1024px
+  - xl: 1280px
+  - 2xl: 1536px
+*/
+
+/* ========== CONTAINER RESPONSIVE ========== */
+.container {
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 var(--space-4);
+}
+
+@media (min-width: 640px) {
+    .container {
+        max-width: 640px;
+        padding: 0 var(--space-6);
+    }
+}
+
+@media (min-width: 768px) {
+    .container {
+        max-width: 768px;
+    }
+}
+
+@media (min-width: 1024px) {
+    .container {
+        max-width: 1024px;
+        padding: 0 var(--space-8);
+    }
+}
+
+@media (min-width: 1280px) {
+    .container {
+        max-width: 1280px;
+    }
+}
+
+@media (min-width: 1536px) {
+    .container {
+        max-width: 1536px;
+    }
+}
+
+/* ========== HERO SECTION RESPONSIVE ========== */
+.hero {
+    padding: var(--space-8) 0;
+}
+
+.hero .container {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-8);
+}
+
+@media (min-width: 768px) {
+    .hero {
+        padding: var(--space-12) 0;
+    }
+    
+    .hero .container {
+        flex-direction: row;
+        align-items: center;
+        gap: var(--space-12);
+    }
+    
+    .hero-content {
+        flex: 1;
+    }
+    
+    .hero-visual {
+        flex: 1;
+    }
+}
+
+@media (min-width: 1024px) {
+    .hero {
+        padding: var(--space-16) 0;
+        min-height: 80vh;
+        display: flex;
+        align-items: center;
+    }
+}
+
+/* ========== SECTION RESPONSIVE ========== */
+.section {
+    padding: var(--space-8) 0;
+}
+
+@media (min-width: 768px) {
+    .section {
+        padding: var(--space-12) 0;
+    }
+}
+
+@media (min-width: 1024px) {
+    .section {
+        padding: var(--space-16) 0;
+    }
+}
+
+/* ========== GRID RESPONSIVE ========== */
+.grid {
+    display: grid;
+    gap: var(--space-6);
+}
+
+/* Mobile: 1 kolom */
+.grid-1,
+.grid-2,
+.grid-3,
+.grid-4 {
+    grid-template-columns: repeat(1, 1fr);
+}
+
+/* Tablet: 2 kolom */
+@media (min-width: 768px) {
+    .grid-2 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .grid-4 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Desktop: 3-4 kolom */
+@media (min-width: 1024px) {
+    .grid-3 {
+        grid-template-columns: repeat(3, 1fr);
+    }
+    
+    .grid-4 {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+/* ========== NAVBAR RESPONSIVE ========== */
+.navbar .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.nav-menu {
+    display: none;
+}
+
+.nav-actions {
+    display: none;
+}
+
+.mobile-menu-btn {
+    display: flex;
+}
+
+@media (min-width: 768px) {
+    .nav-menu {
+        display: flex;
+    }
+    
+    .nav-actions {
+        display: flex;
+    }
+    
+    .mobile-menu-btn {
+        display: none;
+    }
+}
+
+/* ========== FOOTER RESPONSIVE ========== */
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    gap: var(--space-8);
+}
+
+.footer-bottom {
+    flex-direction: column;
+    gap: var(--space-4);
+    text-align: center;
+}
+
+@media (min-width: 640px) {
+    .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .footer-col:first-child {
+        grid-column: span 2;
+    }
+}
+
+@media (min-width: 768px) {
+    .footer-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+    
+    .footer-col:first-child {
+        grid-column: span 2;
+    }
+    
+    .footer-bottom {
+        flex-direction: row;
+        justify-content: space-between;
+        text-align: left;
+    }
+}
+
+@media (min-width: 1024px) {
+    .footer-grid {
+        grid-template-columns: repeat(5, 1fr);
+    }
+    
+    .footer-col:first-child {
+        grid-column: span 2;
+    }
+}
+
+/* ========== CARD RESPONSIVE ========== */
+.feature-card,
+.pricing-card,
+.case-study-card {
+    width: 100%;
+}
+
+@media (min-width: 640px) {
+    .feature-card,
+    .pricing-card,
+    .case-study-card {
+        min-height: auto;
+    }
+}
+
+/* ========== FORM RESPONSIVE ========== */
+.contact-form-container,
+.contact-info-container {
+    width: 100%;
+}
+
+@media (min-width: 768px) {
+    .contact-form-container,
+    .contact-info-container {
+        width: 50%;
+    }
+}
+
+/* Form Row Responsive */
+.form-row {
+    flex-direction: column;
+    gap: var(--space-4);
+}
+
+@media (min-width: 640px) {
+    .form-row {
+        flex-direction: row;
+    }
+    
+    .form-row > * {
+        flex: 1;
+    }
+}
+
+/* ========== TABLE RESPONSIVE ========== */
+.feature-table,
+.comparison-table {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+}
+
+@media (min-width: 768px) {
+    .feature-table,
+    .comparison-table {
+        overflow-x: visible;
+    }
+}
+
+/* ========== TABS RESPONSIVE ========== */
+.tab-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2);
+    margin-bottom: var(--space-6);
+}
+
+.tab-btn {
+    flex: 1;
+    min-width: 120px;
+    text-align: center;
+}
+
+@media (min-width: 640px) {
+    .tab-btn {
+        flex: none;
+    }
+}
+
+/* ========== PRICING CARDS RESPONSIVE ========== */
+.pricing-grid {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-6);
+}
+
+@media (min-width: 768px) {
+    .pricing-grid {
+        flex-direction: row;
+        align-items: stretch;
+    }
+    
+    .pricing-card {
+        flex: 1;
+    }
+}
+
+/* ========== TEAM GRID RESPONSIVE ========== */
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    gap: var(--space-6);
+}
+
+@media (min-width: 640px) {
+    .team-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 1024px) {
+    .team-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/* ========== SALES TEAM RESPONSIVE ========== */
+.sales-team-grid {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    gap: var(--space-6);
+}
+
+@media (min-width: 640px) {
+    .sales-team-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 1024px) {
+    .sales-team-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/* ========== FAQ RESPONSIVE ========== */
+.faq-grid {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    gap: var(--space-4);
+}
+
+@media (min-width: 768px) {
+    .faq-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* ========== PROCESS STEPS RESPONSIVE ========== */
+.process-steps {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-6);
+}
+
+@media (min-width: 768px) {
+    .process-steps {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: space-between;
+    }
+    
+    .step {
+        flex: 0 0 calc(33.333% - var(--space-4));
+        margin-bottom: var(--space-6);
+    }
+}
+
+@media (min-width: 1024px) {
+    .process-steps {
+        flex-wrap: nowrap;
+    }
+    
+    .step {
+        flex: 1;
+        margin-bottom: 0;
+    }
+}
+
+/* ========== TIMELINE RESPONSIVE ========== */
+.timeline {
+    position: relative;
+    padding-left: var(--space-8);
+}
+
+.timeline::before {
+    content: '';
+    position: absolute;
+    left: 20px;
+    top: 0;
+    bottom: 0;
+    width: 2px;
+    background-color: var(--border-light);
+}
+
+.timeline-item {
+    position: relative;
+    margin-bottom: var(--space-8);
+}
+
+.timeline-date {
+    position: absolute;
+    left: -70px;
+    top: 0;
+    font-weight: var(--font-bold);
+    color: var(--primary-600);
+}
+
+.timeline-content {
+    padding: var(--space-4);
+    background-color: var(--bg-card);
+    border-radius: var(--radius-lg);
+    border: 1px solid var(--border-light);
+}
+
+@media (min-width: 768px) {
+    .timeline {
+        padding-left: 0;
+    }
+    
+    .timeline::before {
+        left: 50%;
+        transform: translateX(-1px);
+    }
+    
+    .timeline-item {
+        width: 50%;
+        padding-right: var(--space-12);
+        margin-bottom: var(--space-12);
+    }
+    
+    .timeline-item:nth-child(even) {
+        margin-left: 50%;
+        padding-right: 0;
+        padding-left: var(--space-12);
+    }
+    
+    .timeline-date {
+        position: absolute;
+        left: auto;
+        right: -80px;
+        top: var(--space-2);
+    }
+    
+    .timeline-item:nth-child(even) .timeline-date {
+        right: auto;
+        left: -80px;
+    }
+}
+
+/* ========== STATS SECTION RESPONSIVE ========== */
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-6);
+}
+
+@media (min-width: 640px) {
+    .stats-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+/* ========== BENEFITS GRID RESPONSIVE ========== */
+.benefits-grid {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    gap: var(--space-4);
+}
+
+@media (min-width: 640px) {
+    .benefits-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 1024px) {
+    .benefits-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+/* ========== OPEN POSITIONS RESPONSIVE ========== */
+.position-card {
+    flex-direction: column;
+    gap: var(--space-4);
+    text-align: center;
+}
+
+@media (min-width: 640px) {
+    .position-card {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        text-align: left;
+    }
+}
+
+/* ========== MOBILE PREVIEW RESPONSIVE ========== */
+.mobile-preview {
+    display: none;
+}
+
+@media (min-width: 768px) {
+    .mobile-preview {
+        display: block;
+    }
+}
+
+/* ========== DASHBOARD PREVIEW RESPONSIVE ========== */
+@media (max-width: 768px) {
+    .dashboard-preview {
+        margin-top: var(--space-8);
+    }
+    
+    .hero .container {
+        flex-direction: column;
+    }
+    
+    .hero-content {
+        order: 1;
+    }
+    
+    .hero-visual {
+        order: 2;
+    }
+}
+
+/* Hide dashboard preview on very small screens */
+@media (max-width: 360px) {
+    .dashboard-preview {
+        display: none;
+    }
+}
+
+/* ========== TEXT RESPONSIVE ========== */
+.hero-title {
+    font-size: var(--text-3xl);
+    line-height: var(--leading-tight);
+}
+
+.section-title {
+    font-size: var(--text-2xl);
+}
+
+.page-title {
+    font-size: var(--text-3xl);
+}
+
+@media (min-width: 768px) {
+    .hero-title {
+        font-size: var(--text-4xl);
+    }
+    
+    .section-title {
+        font-size: var(--text-3xl);
+    }
+    
+    .page-title {
+        font-size: var(--text-4xl);
+    }
+}
+
+@media (min-width: 1024px) {
+    .hero-title {
+        font-size: var(--text-5xl);
+    }
+    
+    .section-title {
+        font-size: var(--text-4xl);
+    }
+    
+    .page-title {
+        font-size: var(--text-5xl);
+    }
+}
+
+/* ========== SPACING RESPONSIVE ========== */
+/* Padding Responsive */
+.p-responsive {
+    padding: var(--space-4);
+}
+
+@media (min-width: 768px) {
+    .p-responsive {
+        padding: var(--space-6);
+    }
+}
+
+@media (min-width: 1024px) {
+    .p-responsive {
+        padding: var(--space-8);
+    }
+}
+
+/* Margin Responsive */
+.m-responsive {
+    margin: var(--space-4) 0;
+}
+
+@media (min-width: 768px) {
+    .m-responsive {
+        margin: var(--space-6) 0;
+    }
+}
+
+@media (min-width: 1024px) {
+    .m-responsive {
+        margin: var(--space-8) 0;
+    }
+}
+
+/* ========== UTILITY CLASSES RESPONSIVE ========== */
+/* Hide on mobile */
+.hide-mobile {
+    display: none;
+}
+
+@media (min-width: 768px) {
+    .hide-mobile {
+        display: block;
+    }
+    
+    .show-mobile {
+        display: none;
+    }
+}
+
+/* Text alignment responsive */
+.text-center-mobile {
+    text-align: center;
+}
+
+@media (min-width: 768px) {
+    .text-center-mobile {
+        text-align: left;
+    }
+}
+
+/* Flex direction responsive */
+.flex-col-mobile {
+    flex-direction: column;
+}
+
+@media (min-width: 768px) {
+    .flex-col-mobile {
+        flex-direction: row;
+    }
+}
+
+/* Grid columns responsive */
+.grid-mobile-1 {
+    grid-template-columns: repeat(1, 1fr);
+}
+
+@media (min-width: 768px) {
+    .grid-mobile-1 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 1024px) {
+    .grid-mobile-1 {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/* ========== IMAGE RESPONSIVE ========== */
+.responsive-image {
+    width: 100%;
+    height: auto;
+    max-width: 100%;
+}
+
+/* ========== CTA SECTION RESPONSIVE ========== */
+.cta-section {
+    padding: var(--space-8) 0;
+    text-align: center;
+}
+
+.cta-actions {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-4);
+    align-items: center;
+}
+
+@media (min-width: 640px) {
+    .cta-actions {
+        flex-direction: row;
+        justify-content: center;
+    }
+}
+
+@media (min-width: 768px) {
+    .cta-section {
+        padding: var(--space-12) 0;
+    }
+}
+
+/* ========== PAGE HERO RESPONSIVE ========== */
+.page-hero {
+    padding: var(--space-8) 0;
+    text-align: center;
+}
+
+@media (min-width: 768px) {
+    .page-hero {
+        padding: var(--space-12) 0;
+    }
+}
+
+@media (min-width: 1024px) {
+    .page-hero {
+        padding: var(--space-16) 0;
+    }
+}
+
+/* ========== FEATURE TABS RESPONSIVE ========== */
+.feature-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2);
+    justify-content: center;
+}
+
+.feature-tab {
+    flex: 1;
+    min-width: 140px;
+    text-align: center;
+}
+
+@media (min-width: 640px) {
+    .feature-tab {
+        flex: none;
+    }
+}
+
+/* ========== BILLING TOGGLE RESPONSIVE ========== */
+.billing-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-4);
+    flex-wrap: wrap;
+}
+
+/* ========== COMPARISON TABLE RESPONSIVE ========== */
+.comparison-table table {
+    min-width: 800px;
+}
+
+@media (min-width: 1024px) {
+    .comparison-table table {
+        min-width: auto;
+    }
+}
+
+/* ========== CONTACT METHODS RESPONSIVE ========== */
+.contact-methods {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    gap: var(--space-6);
+}
+
+@media (min-width: 640px) {
+    .contact-methods {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* ========== QUICK FAQ RESPONSIVE ========== */
+.quick-faq {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    gap: var(--space-6);
+}
+
+@media (min-width: 768px) {
+    .quick-faq {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}

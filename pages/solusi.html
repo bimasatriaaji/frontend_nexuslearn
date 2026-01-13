@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="id" data-tema="terang">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solusi | NexusLearn</title>
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="../assets/css/base.css">
+    <link rel="stylesheet" href="../assets/css/layout.css">
+    <link rel="stylesheet" href="../assets/css/components.css">
+    <link rel="stylesheet" href="../assets/css/navigation.css">
+    <link rel="stylesheet" href="../assets/css/utilities.css">
+    <link rel="stylesheet" href="../assets/css/responsive.css">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📚</text></svg>">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <a href="../index.html" class="logo">
+                <div class="logo-icon">NL</div>
+                <span class="logo-text">Nexus<span class="logo-highlight">Learn</span></span>
+            </a>
+            
+            <div class="nav-menu">
+                <a href="../index.html" class="nav-link">Beranda</a>
+                <a href="fitur.html" class="nav-link">Fitur</a>
+                <a href="solusi.html" class="nav-link aktif">Solusi</a>
+                <a href="harga.html" class="nav-link">Harga</a>
+                <a href="tentang.html" class="nav-link">Tentang</a>
+                <a href="kontak.html" class="nav-link">Kontak</a>
+            </div>
+            
+            <div class="nav-actions">
+                <a href="#" class="btn btn-text">Masuk</a>
+                <a href="harga.html" class="btn btn-primary">Mulai Gratis</a>
+                <button class="theme-toggle" id="themeToggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </div>
+            
+            <button class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <section class="page-hero">
+        <div class="container">
+            <div class="page-hero-content">
+                <h1 class="page-title">Solusi untuk Segala Jenis Organisasi</h1>
+                <p class="page-subtitle">Platform yang disesuaikan dengan kebutuhan spesifik setiap industri</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="solution-tabs">
+                <div class="tab-nav">
+                    <button class="tab-btn aktif" data-tab="pendidikan">Pendidikan</button>
+                    <button class="tab-btn" data-tab="perusahaan">Perusahaan</button>
+                    <button class="tab-btn" data-tab="pemerintah">Pemerintah</button>
+                    <button class="tab-btn" data-tab="nonprofit">Non-Profit</button>
+                </div>
+                
+                <!-- Pendidikan -->
+                <div class="tab-content aktif" id="pendidikan">
+                    <div class="grid grid-2 align-center">
+                        <div>
+                            <h2>Solusi untuk Institusi Pendidikan</h2>
+                            <p>Platform komprehensif untuk sekolah, universitas, dan lembaga pelatihan dengan dukungan penuh untuk administrasi akademik dan pembelajaran digital.</p>
+                            <ul class="feature-list">
+                                <li><i class="fas fa-check"></i> Sistem Manajemen Sekolah (SMS) terintegrasi</li>
+                                <li><i class="fas fa-check"></i> Manajemen kurikulum dan silabus</li>
+                                <li><i class="fas fa-check"></i> Perpustakaan digital dengan e-book dan video</li>
+                                <li><i class="fas fa-check"></i> Rapor digital dan transkrip elektronik</li>
+                                <li><i class="fas fa-check"></i> Komunikasi orang tua melalui aplikasi mobile</li>
+                                <li><i class="fas fa-check"></i> Ujian online dengan sistem pengawasan</li>
+                                <li><i class="fas fa-check"></i> Penelitian dan publikasi akademik</li>
+                            </ul>
+                            <a href="kontak.html" class="btn btn-primary">Minta Demo Pendidikan</a>
+                        </div>
+                        <div class="solution-preview">
+                            <div class="education-demo">
+                                <div class="demo-header">Sistem Pendidikan Terpadu</div>
+                                <div class="demo-features">
+                                    <div class="demo-feature">
+                                        <i class="fas fa-user-graduate"></i>
+                                        <span>Manajemen Siswa</span>
+                                    </div>
+                                    <div class="demo-feature">
+                                        <i class="fas fa-chalkboard-teacher"></i>
+                                        <span>Portal Guru</span>
+                                    </div>
+                                    <div class="demo-feature">
+                                        <i class="fas fa-book-open"></i>
+                                        <span>Materi Digital</span>
+                                    </div>
+                                    <div class="demo-feature">
+                                        <i class="fas fa-chart-bar"></i>
+                                        <span>Analitik Akademik</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Perusahaan -->
+                <div class="tab-content" id="perusahaan">
+                    <div class="grid grid-2 align-center">
+                        <div>
+                            <h2>Solusi untuk Perusahaan & Korporasi</h2>
+                            <p>Platform pelatihan karyawan dengan fokus pada pengembangan skill, compliance, dan sertifikasi profesional untuk meningkatkan produktivitas organisasi.</p>
+                            <ul class="feature-list">
+                                <li><i class="fas fa-check"></i> Manajemen program pelatihan perusahaan</li>
+                                <li><i class="fas fa-check"></i> Tracking sertifikasi dan lisensi karyawan</li>
+                                <li><i class="fas fa-check"></i> Pelatihan compliance dan regulasi</li>
+                                <li><i class="fas fa-check"></i> Analisis skill gap dan kebutuhan training</li>
+                                <li><i class="fas fa-check"></i> Integrasi dengan sistem HRIS (Human Resources)</li>
+                                <li><i class="fas fa-check"></i> Laporan ROI (Return on Investment) pelatihan</li>
+                                <li><i class="fas fa-check"></i> Onboarding karyawan baru secara digital</li>
+                            </ul>
+                            <a href="kontak.html" class="btn btn-primary">Minta Demo Perusahaan</a>
+                        </div>
+                        <div class="solution-preview">
+                            <div class="corporate-demo">
+                                <div class="demo-header">Corporate Learning Platform</div>
+                                <div class="demo-features">
+                                    <div class="demo-feature">
+                                        <i class="fas fa-certificate"></i>
+                                        <span>Manajemen Sertifikasi</span>
+                                    </div>
+                                    <div class="demo-feature">
+                                        <i class="fas fa-chart-line"></i>
+                                        <span>Analitik Keterampilan</span>
+                                    </div>
+                                    <div class="demo-feature">
+                                        <i class="fas fa-shield-alt"></i>
+                                        <span>Training Compliance</span>
+                                    </div>
+                                    <div class="demo-feature">
+                                        <i class="fas fa-users"></i>
+                                        <span>Onboarding Digital</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Pemerintah -->
+                <div class="tab-content" id="pemerintah">
+                    <div class="grid grid-2 align-center">
+                        <div>
+                            <h2>Solusi untuk Instansi Pemerintah</h2>
+                            <p>Platform khusus untuk pelatihan pegawai pemerintah dengan fokus pada compliance, regulasi, dan pengembangan kapasitas aparatur negara.</p>
+                            <ul class="feature-list">
+                                <li><i class="fas fa-check"></i> Sistem pelatihan aparatur sipil negara (ASN)</li>
+                                <li><i class="fas fa-check"></i> Manajemen diklat dan sertifikasi pegawai</li>
+                                <li><i class="fas fa-check"></i> Platform e-learning untuk masyarakat umum</li>
+                                <li><i class="fas fa-check"></i> Integrasi dengan sistem kepegawaian pemerintah</li>
+                                <li><i class="fas fa-check"></i> Pelaporan kinerja dan evaluasi pelatihan</li>
+                                <li><i class="fas fa-check"></i> Keamanan data tingkat tinggi (government grade)</li>
+                            </ul>
+                            <a href="kontak.html" class="btn btn-primary">Minta Demo Pemerintah</a>
+                        </div>
+                        <div class="solution-preview">
+                            <div class="government-demo">
+                                <div class="demo-header">Platform Pemerintah</div>
+                                <div class="demo-features">
+                                    <div class="demo-feature">
+                                        <i class="fas fa-landmark"></i>
+                                        <span>Pelatihan ASN</span>
+                                    </div>
+                                    <div class="demo-feature">
+                                        <i class="fas fa-file-contract"></i>
+                                        <span>Compliance Training</span>
+                                    </div>
+                                    <div class="demo-feature">
+                                        <i class="fas fa-database"></i>
+                                        <span>Data Security</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section bg-light">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Proses Implementasi</h2>
+                <p class="section-subtitle">Pendekatan terstruktur kami memastikan kesuksesan implementasi</p>
+            </div>
+            
+            <div class="process-steps">
+                <div class="step">
+                    <div class="step-number">01</div>
+                    <div class="step-content">
+                        <h3>Analisis Kebutuhan</h3>
+                        <p>Identifikasi kebutuhan spesifik organisasi Anda melalui konsultasi mendalam</p>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-number">02</div>
+                    <div class="step-content">
+                        <h3>Perencanaan & Desain</h3>
+                        <p>Desain solusi yang sesuai dengan struktur dan proses organisasi Anda</p>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-number">03</div>
+                    <div class="step-content">
+                        <h3>Implementasi & Kustomisasi</h3>
+                        <p>Setup platform dan kustomisasi sesuai kebutuhan spesifik Anda</p>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-number">04</div>
+                    <div class="step-content">
+                        <h3>Training & Peluncuran</h3>
+                        <p>Training pengguna dan dukungan peluncuran untuk memastikan adopsi optimal</p>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-number">05</div>
+                    <div class="step-content">
+                        <h3>Dukungan Berkelanjutan</h3>
+                        <p>Dukungan teknis dan konsultasi berkelanjutan untuk keberhasilan jangka panjang</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Studi Kasus</h2>
+                <p class="section-subtitle">Bagaimana organisasi lain menggunakan NexusLearn</p>
+            </div>
+            
+            <div class="grid grid-3">
+                <div class="card case-study-card">
+                    <div class="case-header">
+                        <div class="case-logo">
+                            <i class="fas fa-university"></i>
+                        </div>
+                        <h3>Universitas Negeri</h3>
+                    </div>
+                    <p class="case-description">
+                        "Menggunakan NexusLearn, kami berhasil mengadopsi pembelajaran hybrid untuk 15,000 mahasiswa dengan peningkatan engagement sebesar 40%."
+                    </p>
+                    <div class="case-stats">
+                        <div class="stat">
+                            <div class="stat-number">15K+</div>
+                            <div class="stat-label">Mahasiswa</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">40%</div>
+                            <div class="stat-label">Peningkatan Engagement</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="card case-study-card">
+                    <div class="case-header">
+                        <div class="case-logo">
+                            <i class="fas fa-building"></i>
+                        </div>
+                        <h3>Perusahaan Teknologi</h3>
+                    </div>
+                    <p class="case-description">
+                        "Platform ini membantu kami melatih 2,000 karyawan dalam compliance dan skill development dengan efisiensi waktu 60% lebih cepat."
+                    </p>
+                    <div class="case-stats">
+                        <div class="stat">
+                            <div class="stat-number">2K</div>
+                            <div class="stat-label">Karyawan</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">60%</div>
+                            <div class="stat-label">Lebih Efisien</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="card case-study-card">
+                    <div class="case-header">
+                        <div class="case-logo">
+                            <i class="fas fa-school"></i>
+                        </div>
+                        <h3>Sekolah Swasta</h3>
+                    </div>
+                    <p class="case-description">
+                        "Komunikasi dengan orang tua menjadi lebih baik dan administrasi akademik 3x lebih efisien sejak menggunakan NexusLearn."
+                    </p>
+                    <div class="case-stats">
+                        <div class="stat">
+                            <div class="stat-number">800</div>
+                            <div class="stat-label">Siswa</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">3x</div>
+                            <div class="stat-label">Lebih Efisien</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="index.html" class="logo">
+                        <div class="logo-icon">NL</div>
+                        <span class="logo-text">Nexus<span class="logo-highlight">Learn</span></span>
+                    </a>
+                    <p class="footer-description">
+                        Platform pembelajaran modern untuk institusi pendidikan dan perusahaan di Indonesia.
+                    </p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Produk</h4>
+                    <a href="pages/fitur.html">Fitur</a>
+                    <a href="pages/solusi.html">Solusi</a>
+                    <a href="pages/harga.html">Harga</a>
+                    <a href="pages/fitur.html#api">API</a>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Perusahaan</h4>
+                    <a href="pages/tentang.html">Tentang Kami</a>
+                    <a href="pages/tentang.html#karir">Karir</a>
+                    <a href="#">Blog</a>
+                    <a href="pages/kontak.html">Kontak</a>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Resources</h4>
+                    <a href="#">Dokumentasi</a>
+                    <a href="#">Pusat Bantuan</a>
+                    <a href="#">Komunitas</a>
+                    <a href="#">Status</a>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Legal</h4>
+                    <a href="#">Kebijakan Privasi</a>
+                    <a href="#">Syarat Layanan</a>
+                    <a href="#">Cookie Policy</a>
+                    <a href="#">GDPR</a>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; <span id="tahunSekarang"></span> NexusLearn. Semua hak dilindungi.</p>
+                <div class="footer-links">
+                    <a href="#">Privasi</a>
+                    <a href="#">Syarat</a>
+                    <a href="#">Sitemap</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="../assets/js/core.js" type="module"></script>
+    <script src="../assets/js/navigation.js" type="module"></script>
+    <script src="../assets/js/ui.js" type="module"></script>
+    <script src="../assets/js/theme.js" type="module"></script>
+</body>
+</html>
